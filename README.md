@@ -1,11 +1,8 @@
 # Campus Workspace
 
-A React single page application where university students sign in with an institutional `ac.bd`
-email and keep private notes. Built for CSE-2340 Software Development I, Mini Project 5 and 6.
-
+- **Live URL:** https://mp-5-6.vercel.app/
+- **Repository:** https://github.com/Naza-abir/Mp-5-6-
 - **Student:** Mohammad Naza Mobashirul Islam (C253089)
-- **Live URL:** _add after deployment_
-- **Repository:** _add after pushing to GitHub_
 
 ## Features
 
